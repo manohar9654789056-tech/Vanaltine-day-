@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine 💖</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+h1 {
+  font-size: 26px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+p {
+  color: white;
+  font-size: 18px;
+}
+
+button {
+  padding: 14px 28px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+#yes {
+  background-color: #2ecc71;
+  color: white;
+}
+
+#no {
+  background-color: #e74c3c;
+  color: white;
+  position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>💘 Will You Be My Valentine? 💘</h1>
+<p>🌹 Sach bolna warna NO pakad me nahi aayega 😜🌹</p>
+
+<button id="yes" onclick="yesClick()">YES 😍💖</button>
+<button id="no" ontouchstart="moveNo()" onmouseover="moveNo()">NO 🙈💔</button>
+
+<script>
+function moveNo() {
+  let x = Math.random() * (window.innerWidth - 120);
+  let y = Math.random() * (window.innerHeight - 120);
+  document.getElementById("no").style.left = x + "px";
+  document.getElementById("no").style.top = y + "px";
+}
+
+function yesClick() {
+  document.body.innerHTML = `
+    <h1>❤️ I LOVE YOU ❤️</h1>
+    <p>🥰 Tumne YES bol hi diya 😘</p>
+    <img src="https://i.imgur.com/0Z8FQYB.jpg" 
+         alt="Teddy Couple" 
+         style="width:80%; max-width:300px; border-radius:20px; margin-top:20px;">
+  `;
+}
+</script>
+
+</body>
+</html>
